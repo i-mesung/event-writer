@@ -1,0 +1,23 @@
+{
+  "name": "event-writer",
+  "version": "1.0.0",
+  "description": "SQS Consumer Lambda - SQS 메시지를 수신하여 MongoDB에 저장",
+  "main": "index.js",
+  "scripts": {
+    "build": "esbuild src/handler.ts --bundle --platform=node --target=node20 --outfile=dist/handler.js --minify"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.161",
+    "@types/node": "^25.4.0",
+    "esbuild": "^0.27.3",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "mongodb": "^7.1.0"
+  }
+}
